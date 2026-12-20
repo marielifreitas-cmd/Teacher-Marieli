@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aulas de inglês com Marieli Freitas</title>
+<meta name="description" content="Aulas de inglês online com Marieli Freitas: ensino inglês para você se sentir livre para explorar o mundo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=DM+Sans:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f1e6; --card:#fffdf8; --navy:#1c2a4d; --pink:#f6b0c8;
+  --pink-deep:#d9467f; --red:#c8342f; --sea:#3a9ea5;
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --hand:"Caveat","Segoe Print","Bradley Hand",cursive;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--navy);font:400 1.05rem/1.7 var(--sans)}
+a{color:var(--navy)}
+:focus-visible{outline:3px solid var(--pink-deep);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 1.25rem}
+section{padding:4.5rem 0}
+p{max-width:60ch}
+p+p{margin-top:1rem}
+h2{font:italic 400 clamp(2.6rem,8vw,4.4rem)/1.15 var(--serif);margin-bottom:1.75rem}
+h2 span{background:linear-gradient(transparent 50%,var(--pink) 50%);padding:0 .15em}
+h3{font:italic 400 1.6rem/1.2 var(--serif);margin-bottom:.4rem}
+.hand{font-family:var(--hand);font-weight:700}
+
+/* topo */
+.nav{display:flex;gap:1.25rem;align-items:center;padding:1rem 1.25rem;max-width:980px;margin:0 auto;overflow-x:auto;white-space:nowrap}
+.nav b{font:700 1.7rem var(--hand);margin-right:auto}
+.nav a{text-decoration:none;font-weight:500;font-size:.95rem}
+.nav a:hover{text-decoration:underline wavy var(--pink-deep)}
+
+/* hero: cartão postal */
+.hero{padding:1.5rem 0 4.5rem}
+.postcard{position:relative;background:var(--card);border:12px solid transparent;
+  border-image:repeating-linear-gradient(135deg,var(--red) 0 16px,var(--card) 16px 28px,var(--navy) 28px 44px,var(--card) 44px 56px) 12;
+  box-shadow:0 14px 30px rgba(28,42,77,.18);transform:rotate(-1deg);
+  display:grid;grid-template-columns:1.35fr 1fr;gap:2rem;padding:2.5rem}
+.postcard h1{font:italic 400 clamp(3.6rem,11vw,7rem)/.95 var(--serif)}
+.postcard h1 span{background:linear-gradient(transparent 55%,var(--pink) 55%)}
+.lead{font-weight:500;font-size:1.15rem;margin-top:1.25rem}
+.hello{font:700 1.7rem/1.2 var(--hand);color:var(--pink-deep);margin-top:1.25rem}
+.btn{display:inline-block;margin-top:1.5rem;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;padding:.85rem 1.7rem;border-radius:999px;transition:background .2s}
+.btn:hover{background:var(--pink-deep)}
+.side{position:relative;display:grid;place-items:center;border-left:2px solid var(--navy);padding-left:2rem}
+.sticker{display:block;width:min(100%,270px);height:auto;border:8px solid #fff;border-radius:3px;box-shadow:0 8px 18px rgba(28,42,77,.25);transform:rotate(3deg)}
+.mark{position:absolute;top:-.5rem;right:-.5rem;width:92px;height:92px;border:3px solid var(--red);border-radius:50%;color:var(--red);display:grid;place-items:center;text-align:center;font:700 1rem/1.05 var(--hand);transform:rotate(-14deg);opacity:.85}
+.star{position:absolute;width:44px;height:44px;background:var(--pink);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);left:.5rem;bottom:-.5rem}
+
+/* sobre */
+.stamps{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.75rem}
+.stamp{background:var(--card);border:2px dashed var(--navy);padding:.55rem .9rem;font:700 1.25rem/1 var(--hand);box-shadow:2px 3px 0 var(--pink)}
+.stamp:nth-child(odd){transform:rotate(-3deg)}
+.stamp:nth-child(even){transform:rotate(2.5deg);border-color:var(--sea);color:var(--sea)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+
+/* valores: boarding pass */
+.prices{background:var(--navy);color:#fff}
+.prices h2 span{background:var(--pink);color:var(--navy)}
+.passes{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:.5rem}
+.pass{position:relative;display:grid;grid-template-columns:1fr auto;background:var(--card);color:var(--navy);border-radius:16px;overflow:hidden}
+.pass::before,.pass::after{content:"";position:absolute;right:calc(var(--stub) - 12px);width:24px;height:24px;border-radius:50%;background:var(--navy)}
+.pass::before{top:-12px}.pass::after{bottom:-12px}
+.pass{--stub:8.5rem}
+.main{padding:1.5rem 1.5rem 1.5rem 1.75rem}
+.stub{width:var(--stub);border-left:3px dashed var(--navy);padding:1.5rem 1rem;font:700 1.35rem/1.15 var(--hand);display:flex;align-items:center;text-align:center;color:var(--pink-deep)}
+.price{font:400 clamp(3.4rem,9vw,4.6rem)/1 var(--serif);margin:.4rem 0}
+.price small{font:500 .95rem var(--sans);margin-left:.35rem}
+.main p{font-size:.95rem}
+.pay{margin-top:2.5rem;font-size:1.1rem}
+.pay strong{border-bottom:3px solid var(--pink)}
+
+/* políticas */
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.note{background:var(--card);padding:1.4rem 1.5rem;box-shadow:0 6px 14px rgba(28,42,77,.12);border-top:8px solid var(--pink)}
+.note:nth-child(odd){transform:rotate(-.8deg)}
+.note:nth-child(even){transform:rotate(.8deg);border-top-color:var(--sea)}
+.note p{font-size:.98rem}
+
+/* ferramentas */
+.tools{background:#efe6d3}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.25rem;padding:0}
+.chips li{list-style:none;background:#fff;border:2px solid var(--pink);border-radius:999px;padding:.4rem 1.1rem;font-weight:500}
+
+/* dicas */
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:1.75rem 2.5rem}
+.tips div{padding-left:1.2rem;border-left:3px dotted var(--pink-deep)}
+.tips p{font-size:.98rem}
+
+/* faq */
+.faq{background:#efe6d3}
+details{background:var(--card);border-radius:14px;margin-bottom:.8rem;max-width:720px;box-shadow:0 3px 8px rgba(28,42,77,.1)}
+summary{cursor:pointer;padding:1rem 1.25rem;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--pink-deep);font-size:1.5rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 1.25rem 1.1rem}
+
+/* carta */
+.letter{background:var(--card);max-width:720px;padding:2.25rem clamp(1.25rem,4vw,3rem);box-shadow:0 10px 24px rgba(28,42,77,.15);transform:rotate(-.6deg);background-image:repeating-linear-gradient(transparent 0 1.69rem,rgba(246,176,200,.35) 1.69rem 1.75rem)}
+.sign{font:700 2rem/1.2 var(--hand);margin-top:1.5rem;color:var(--pink-deep)}
+
+footer{background:var(--navy);color:#fff;text-align:center;padding:3.5rem 0}
+footer .big{font:italic 400 clamp(3.5rem,12vw,7rem)/1 var(--serif)}
+footer .big span{background:var(--pink);color:var(--navy);padding:0 .2em}
+footer p{margin:1rem auto 0}
+footer a{color:#fff}
+
+@media (max-width:760px){
+  section{padding:3.25rem 0}
+  .postcard{grid-template-columns:1fr;padding:1.5rem}
+  .side{border-left:0;border-top:2px solid var(--navy);padding:2rem 0 0}
+  .two,.passes,.notes,.tips{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Seções">
+  <b>marieli.fs</b>
+  <a href="#valores">Valores</a>
+  <a href="#politicas">Políticas</a>
+  <a href="#ferramentas">Ferramentas</a>
+  <a href="#duvidas">Dúvidas</a>
+</nav>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="postcard">
+      <div>
+        <h1><span>Manual</span> de aula</h1>
+        <p class="lead">Um guia de como você estará mais próximo da realização do seu objetivo.</p>
+        <p class="hello">Ensino inglês para você se sentir livre para explorar o mundo.</p>
+        <a class="btn" href="https://abrir.link/upqll">Falar comigo</a>
+      </div>
+      <div class="side">
+        <img class="sticker" src="foto-marieli.jpg" width="900" height="1200" alt="Marieli Freitas, professora de inglês">
+        <div class="mark">english<br>teacher</div>
+        <div class="star" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="wrap two">
+    <div>
+      <h2><span>Sobre mim</span></h2>
+      <p>Comecei a estudar inglês aos 14 anos, em escola de idiomas no Brasil, e depois fiz um intercâmbio de 6 meses na Austrália. Desde 2019, dou aulas e compartilho essa experiência.</p>
+      <p>Sou formada em Publicidade e Propaganda e pós-graduada em Ensino de Língua Inglesa. Minha paixão por idiomas me levou a um intercâmbio de seis meses na Austrália (2019) e a uma imersão de seis meses na Argentina estudando espanhol (2024). Agora, como nômade digital, explorei 15 países sozinha.</p>
+    </div>
+    <div>
+      <h3>Carimbos no passaporte</h3>
+      <p>Cada lugar virou vocabulário, história e conversa para a aula.</p>
+      <div class="stamps">
+        <span class="stamp">Austrália</span><span class="stamp">Argentina</span><span class="stamp">Chile</span>
+        <span class="stamp">França</span><span class="stamp">Portugal</span><span class="stamp">Espanha</span>
+        <span class="stamp">Tailândia</span><span class="stamp">Vietnã</span><span class="stamp">Japão</span>
+        <span class="stamp">Indonésia</span><span class="stamp">Singapura</span><span class="stamp">Malásia</span>
+        <span class="stamp">Coreia do Sul</span><span class="stamp">Reino Unido</span><span class="stamp">Itália</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="objetivos" class="tools">
+  <div class="wrap">
+    <h2><span>Objetivos e expectativas</span></h2>
+    <div class="two">
+      <div>
+        <h3>Em 6 meses de curso</h3>
+        <p>Nos próximos 6 meses, busco que você melhore sua comunicação oral e escrita em inglês, adquira vocabulário relevante e fortaleça habilidades de compreensão auditiva e leitura. Encorajo uma rotina de estudo, participação ativa nas aulas e práticas independentes.</p>
+        <p>Nosso objetivo é que, ao final, você observe progresso, ganhe confiança na comunicação e realize avaliações regulares para ajustar metas.</p>
+      </div>
+      <div>
+        <h3>O que vamos trabalhar</h3>
+        <p>Concentro nossos esforços na expansão do vocabulário por meio de atividades envolventes e jogos interativos. Também aprimoraremos a escuta com atividades específicas e exploraremos diálogos que aplicam o vocabulário em conversas realistas.</p>
+        <p>A ênfase nas estruturas gramaticais é ajustada ao seu nível de conhecimento. O método integrado oferece uma experiência dinâmica e personalizada, eficaz e divertida.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="prices" id="valores">
+  <div class="wrap">
+    <h2><span>Valores</span></h2>
+    <div class="passes">
+      <article class="pass">
+        <div class="main">
+          <h3>Aula individual</h3>
+          <div class="price">R$ 300<small>por mês</small></div>
+          <p>Só você e eu, com o conteúdo do seu jeito.</p>
+        </div>
+        <div class="stub">1 aula por semana</div>
+      </article>
+      <article class="pass">
+        <div class="main">
+          <h3>Duplas ou trios</h3>
+          <div class="price">R$ 260<small>por mês, por pessoa</small></div>
+          <p>Você fica responsável por encontrar seu(s) parceiro(s) de aula. Eu não faço a formação dos grupos.</p>
+        </div>
+        <div class="stub">1 aula por semana</div>
+      </article>
+    </div>
+    <p class="pay"><strong>Pagamento até o dia 10 de cada mês</strong>, por boleto bancário ou transferência internacional via Wise.</p>
+  </div>
+</section>
+
+<section id="politicas">
+  <div class="wrap">
+    <h2><span>Acordos e políticas da aula</span></h2>
+    <div class="notes">
+      <div class="note"><h3>Regras básicas de conduta</h3><p>Seja pontual, participativo e respeitoso durante as aulas, buscando aprimorar suas habilidades por meio de feedback construtivo. Juntos, criaremos um ambiente saudável para o aprendizado.</p></div>
+      <div class="note"><h3>Internet e câmera ligada</h3><p>Garanta acesso estável à internet e mantenha a câmera ligada para uma experiência mais eficaz e interativa. Busque um ambiente sem ruídos e use um microfone de qualidade.</p></div>
+      <div class="note"><h3>Tarefas de casa e avaliações</h3><p>Certifique-se de compreender claramente as instruções e, em caso de dúvidas, entre em contato. Não aplico provas nem atribuo notas.</p></div>
+      <div class="note"><h3>Cancelamento e reagendamento</h3><p>Cancele ou reagende com 24 horas de antecedência para evitar a cobrança da aula. Atrasos de até 10 minutos são tolerados.</p></div>
+      <div class="note"><h3>Feriados e férias</h3><p>O total contratado é de 22 aulas. Feriados e férias são datas puladas no calendário, e as aulas seguem nas semanas seguintes até completar as 22.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="tools" id="ferramentas">
+  <div class="wrap">
+    <h2><span>Ferramentas tecnológicas</span></h2>
+    <p>As aulas acontecem pelo Google Meet. Se você nunca usou, veja as instruções no <a href="https://support.google.com/meet" target="_blank" rel="noopener">guia do Google Meet</a>.</p>
+    <p>Durante as aulas também usamos:</p>
+    <ul class="chips">
+      <li>Google Meet</li><li>Wordwall</li><li>Listen in English</li>
+      <li>Test English</li><li>YouTube</li><li>Claude</li>
+    </ul>
+  </div>
+</section>
+
+<section id="dicas">
+  <div class="wrap">
+    <h2><span>Dicas de aprendizado e motivação</span></h2>
+    <div class="tips">
+      <div><h3>Associação visual</h3><p>Ligue conceitos a imagens. Para lembrar uma palavra nova em inglês, imagine uma cena com ela.</p></div>
+      <div><h3>Mapas mentais</h3><p>Use desenhos e palavras-chave para conectar ideias. Ótimo para revisar.</p></div>
+      <div><h3>Técnica Pomodoro</h3><p>Estude por 25 minutos e faça uma pausa de 5. Mantém o foco e evita cansaço.</p></div>
+      <div><h3>Ensinar outros</h3><p>Explique o que aprendeu para alguém. Ensinar é uma das melhores formas de aprender.</p></div>
+      <div><h3>Flashcards</h3><p>Use cartões com perguntas de um lado e respostas do outro. Prático e divertido.</p></div>
+      <div><h3>Repetição espaçada</h3><p>Revise o material em intervalos crescentes: primeiro dia, depois semana, depois mês.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="duvidas">
+  <div class="wrap">
+    <h2><span>Dúvidas frequentes</span></h2>
+    <details><summary>Quantos minutos posso atrasar?</summary><p>O atraso é tolerado até 10 minutos.</p></details>
+    <details><summary>Como reagendar ou cancelar uma aula?</summary><p>Avise com pelo menos 24 horas de antecedência para não ser cobrado pela aula.</p></details>
+    <details><summary>Como funcionam as avaliações?</summary><p>Não são atribuídas notas no estilo tradicional de ensino. Fazemos avaliações regulares para acompanhar seu progresso e ajustar metas.</p></details>
+    <details><summary>Posso fazer aula em dupla ou trio?</summary><p>Sim, a R$ 260,00 por pessoa por mês. Você encontra seu(s) parceiro(s); eu não faço a formação dos grupos.</p></details>
+  </div>
+</section>
+
+<section id="motivacao">
+  <div class="wrap">
+    <h2><span>Palavras de motivação</span></h2>
+    <div class="letter">
+      <p>Estou super animada por embarcar nesta jornada de aprendizado contigo! Quero que saiba que acredito muito no seu potencial. Aprender um novo idioma é uma aventura incrível e estou aqui para te apoiar a cada passo.</p>
+      <p>Lembre-se que está tudo bem em errar. Cada desafio é uma oportunidade para crescer e aprender mais. Estarei ao seu lado, celebrando cada conquista e te ajudando a superar os obstáculos.</p>
+      <p>Estou ansiosa para ver todo o seu progresso e estou aqui para tornar esta experiência divertida e recompensadora. Vamos juntos transformar este desafio em uma grande vitória!</p>
+      <p class="sign">Com carinho e apoio,<br>Marieli Freitas</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big">Thank <span>you</span></div>
+    <p><a href="https://instagram.com/marieli.fs" target="_blank" rel="noopener">@marieli.fs no Instagram</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
